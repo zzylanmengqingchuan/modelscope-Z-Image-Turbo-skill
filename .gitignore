@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Sensitive data
+.env
+
+# Generated images
+*.jpg
+*.png
+*.jpeg
+!example.*
+
+# Data directory
+data/
